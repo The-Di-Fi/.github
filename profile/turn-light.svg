@@ -1,7 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 290" width="1000" height="290" role="img" aria-label="The story's reply: the crystal fills with gold">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 322" width="1000" height="322" role="img" aria-label="The story's reply">
 <title>The story's reply</title>
-<rect x="1" y="1" width="998" height="288" rx="16" fill="#fdfcfb" stroke="#e4dccf"/>
-<text font-family="Georgia, 'Iowan Old Style', 'Palatino Linotype', serif" font-size="23" fill="#18150f"><tspan x="48" y="64">For a breath nothing happens. Then the light comes up through it</tspan><tspan x="48" y="100">from the center, slow and deep, and it isn't white or green or blue.</tspan><tspan x="48" y="136">It's gold. The whole crystal fills with it, steady and warm, and</tspan><tspan x="48" y="172">the noise of the hall drops by half as heads turn.</tspan>
-<tspan x="48" y="236" fill="#6d6252" font-style="italic">"Please hold your hand there a moment longer."</tspan></text>
-<g transform="translate(920 214) rotate(-8 18 18)"><rect width="36" height="36" rx="8" fill="#dea44e"/><g fill="#18150f" transform="scale(.36)"><circle cx="28" cy="28" r="10"/><circle cx="52" cy="52" r="10"/><circle cx="76" cy="76" r="10"/></g></g>
+<rect x="1" y="1" width="998" height="320" rx="16" fill="#fdfcfb" stroke="#e4dccf"/>
+<text x="52" y="44" fill="#dea44e" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" font-weight="700" letter-spacing="2.5">THE STORY</text>
+<text font-family="Georgia, 'Iowan Old Style', 'Palatino Linotype', serif" font-size="25" fill="#18150f"><tspan x="52" y="88">You set your hand on the crystal. For a breath nothing happens, and then the</tspan><tspan x="52" y="126">light comes up through it from the center, slow and deep, and it isn't white or</tspan><tspan x="52" y="164">green or blue. It's gold. The whole crystal fills with it, steady and warm, and the</tspan><tspan x="52" y="202">noise of the hall drops by half as heads turn.</tspan></text>
+<text font-family="Georgia, 'Iowan Old Style', 'Palatino Linotype', serif" font-size="25" fill="#6d6252" font-style="italic"><tspan x="52" y="260">Lisette's quill stops. “Please hold your hand there a moment longer.”</tspan></text>
+<g transform="translate(908 244) scale(.42)"><rect width="100" height="100" rx="16" fill="#dea44e" transform="rotate(-15 50 50)"/><g fill="#18150f" transform="rotate(-7 50 50)"><circle cx="26" cy="26" r="9"/><circle cx="50" cy="50" r="9"/><circle cx="74" cy="74" r="9"/></g></g>
 </svg>
